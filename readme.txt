@@ -1,0 +1,1 @@
+Convert the latest version of file to minified js to replace in plugin
